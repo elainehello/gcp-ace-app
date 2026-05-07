@@ -1,0 +1,48 @@
+{
+  "topics": [
+    {
+      "id": "iam",
+      "name": "IAM",
+      "domain": "Security",
+      "subdomain": "Identity",
+      "examSection": "Configuring access and security"
+    },
+    {
+      "id": "compute-engine",
+      "name": "Compute Engine",
+      "domain": "Compute",
+      "subdomain": "Virtual Machines",
+      "examSection": "Planning and configuring"
+    }
+  ],
+
+  "cards": [
+    {
+      "id": "iam-1",
+      "question": "What is a role in GCP?",
+      "answer": "A collection of permissions.",
+      "topics": ["iam"],
+      "tags": ["security", "permissions"],
+      "difficulty": 1,
+      "relatedCards": [],
+      "review": {
+        "correct": 0,
+        "incorrect": 0
+      }
+    },
+
+    {
+      "id": "compute-1",
+      "question": "What is Compute Engine?",
+      "answer": "Google Cloud virtual machine service.",
+      "topics": ["compute-engine"],
+      "tags": ["vm", "compute"],
+      "difficulty": 1,
+      "relatedCards": [],
+      "review": {
+        "correct": 0,
+        "incorrect": 0
+      }
+    }
+  ]
+}
